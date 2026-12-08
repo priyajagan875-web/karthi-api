@@ -1,0 +1,1 @@
+printf "venv/\n__pycache__/\nterraform/.terraform/\n*.tfstate\n*.tfstate.backup\n" > .gitignore
